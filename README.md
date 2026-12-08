@@ -90,7 +90,7 @@ Private repos — details are confidential, shown here for scope and activity on
 ### 🔬 Deep Commit Statistics
 
 <!-- AUTO:STATS-NOTE:START -->
-<sub>Computed 2026-12-07 from each owned <b>non-fork</b> repo's default-branch history via the GitHub REST API — more accurate than the public contribution graph (which only counts commits made with a GitHub-verified email). Forks are excluded on purpose: counting their upstream history would wildly overstate the numbers.</sub>
+<sub>Computed 2026-12-08 from each owned <b>non-fork</b> repo's default-branch history via the GitHub REST API — more accurate than the public contribution graph (which only counts commits made with a GitHub-verified email). Forks are excluded on purpose: counting their upstream history would wildly overstate the numbers.</sub>
 <!-- AUTO:STATS-NOTE:END -->
 
 <!-- AUTO:STATS-TABLE:START -->
@@ -98,10 +98,13 @@ Private repos — details are confidential, shown here for scope and activity on
 |---|---|
 | Total repositories | 75 (56 public · 19 private · 39 forks) |
 | Original (non-fork) repositories | 36 |
-| **Total commits across owned repos** | **1492** |
+| **Total commits across owned repos** | **1493** |
 | — commits in private repos | 1251 (19 repos) |
-| — commits in public repos | 241 (17 repos) |
-| Pull requests authored | 138 (129 merged · 5 open) |
+| — commits in public repos | 242 (17 repos) |
+| Pull requests authored | 138 (129 merged · {
+  "documentation_url": "https://docs.github.com/free-pro-team@latest/rest/overview/rate-limits-for-the-rest-api#about-secondary-rate-limits",
+  "message": "You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) If you reach out to GitHub Support for help, please include the request ID 3C31:1A002C:B697E5:20EEF8D:6B181D89."
+}0 open) |
 | Total stars earned | 10 |
 | Busiest repo by commits | `supergame-meme` — 509 commits |
 | Primary language by code volume | Jupyter Notebook (bytes-weighted across owned non-fork repos) |
