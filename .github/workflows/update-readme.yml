@@ -2,8 +2,8 @@ name: Refresh profile README
 
 on:
   schedule:
-    # 04:00 UTC daily — catches up on the previous day's activity across all repos.
-    - cron: '0 4 * * *'
+    # Every 6 hours — keeps per-project status (activity, CI, releases) current across all repos.
+    - cron: '17 */6 * * *'
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -24,7 +24,11 @@ jobs:
           # Needs read access across owned repos (including private ones) — the default
           # GITHUB_TOKEN only sees this one repo, so a PAT with `repo` scope is required.
           GH_TOKEN: ${{ secrets.PROFILE_PAT }}
-        run: bash scripts/update-readme.sh
+        run: |
+          bash scripts/update-readme.sh
+          # Rebuild the Featured / Open Source tables with live per-project status
+          # (activity, CI, release, open issues); auto-adds any new public repo.
+          python3 scripts/project_status.py
 
       - name: Commit and push if changed
         run: |
@@ -35,7 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git commit -m "chore: refresh live repo/commit stats"
+          git commit -m "chore: refresh live project status and stats"
           # Guard against overlapping runs (e.g. a push trigger and a manual/scheduled run
           # landing close together) racing on the same ref — rebase onto whatever landed
           # first and retry a few times before giving up.
