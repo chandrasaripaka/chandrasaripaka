@@ -63,7 +63,7 @@ Private repos — details are confidential, shown here for scope and activity on
 <!-- AUTO:OPENSOURCE-TABLE:START -->
 | Project | Description | Stack | Status | CI | Release | Open issues | Stars | Commits |
 |---|---|---|---|---|---|---|---|---|
-| [StockSage](https://github.com/chandrasaripaka/StockSage) | Stock analysis tooling | Python | 🟡 Recent | — | — | 0 | ⭐ 3 | 78 |
+| [StockSage](https://github.com/chandrasaripaka/StockSage) | Stock analysis tooling | Python | 🟢 Active | ✅ passing | — | 0 | ⭐ 3 | 84 |
 | [LLMRouter](https://github.com/chandrasaripaka/LLMRouter) | LLM request routing | TypeScript | 🟡 Recent | — | — | 0 | ⭐ 2 | 21 |
 | [debt4loop](https://github.com/chandrasaripaka/debt4loop) | Full-stack web app | TypeScript | 🟡 Recent | — | — | 0 | ⭐ 0 | 20 |
 | [ai-portfolio](https://github.com/chandrasaripaka/ai-portfolio) | Portfolio site | TypeScript | 🟡 Recent | — | — | 0 | ⭐ 0 | 6 |
@@ -108,10 +108,10 @@ Private repos — details are confidential, shown here for scope and activity on
 |---|---|
 | Total repositories | 75 (56 public · 19 private · 39 forks) |
 | Original (non-fork) repositories | 36 |
-| **Total commits across owned repos** | **1523** |
+| **Total commits across owned repos** | **1530** |
 | — commits in private repos | 1259 (19 repos) |
-| — commits in public repos | 264 (17 repos) |
-| Pull requests authored | 141 (129 merged · 8 open) |
+| — commits in public repos | 271 (17 repos) |
+| Pull requests authored | 142 (130 merged · 8 open) |
 | Total stars earned | 10 |
 | Busiest repo by commits | `supergame-meme` — 509 commits |
 | Primary language by code volume | Jupyter Notebook (bytes-weighted across owned non-fork repos) |
