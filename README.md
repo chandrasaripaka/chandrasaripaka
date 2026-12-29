@@ -43,32 +43,42 @@
 Private repos — details are confidential, shown here for scope and activity only.
 
 <!-- AUTO:FEATURED-TABLE:START -->
-| Project | Stack | Commits | Last Active |
-|---|---|---|---|
-| **Hygieia** (`rppg-multimodal-clean-repo`) — AI-native health OS: rPPG vitals, AI companion, mobile | Python · TypeScript · Swift/Kotlin | 117 | 2026-12 |
-| `supergame-meme` | TypeScript | 509 | 2026-02 |
-| `kikk` | TypeScript | 132 | 2026-05 |
-| `critico-website` | TypeScript | 135 | 2025-09 |
-| `my-professional-architect` | TypeScript | 52 | 2026-12 |
-| `WorkSlackAI` | TypeScript · JS | 41 | 2025-04 |
-| `streamhubpro` | TypeScript · Go · Rust | 130 | 2026-08 |
-| `JiyaSite` | TypeScript | 21 | 2025-11 |
-| **Entergram** — persistent engineering memory / MCP server for AI coding agents | TypeScript · Node | 155 | 2026-12 |
+| Project | Stack | Status | CI | Commits | Last Active |
+|---|---|---|---|---|---|
+| **Hygieia** (`rppg-multimodal-clean-repo`) — AI-native health OS: rPPG vitals, AI companion, mobile | Python · TypeScript · Swift/Kotlin | 🟢 Active | ❌ failing | 117 | 2026-12-27 |
+| `supergame-meme` | TypeScript | ⚪ Paused | — | 509 | 2026-02-02 |
+| `kikk` | TypeScript | ⚪ Paused | — | 132 | 2026-05-10 |
+| `critico-website` | TypeScript | ⚪ Paused | — | 135 | 2025-09-08 |
+| `my-professional-architect` | TypeScript | 🟢 Active | — | 52 | 2026-12-13 |
+| `WorkSlackAI` | TypeScript · JS | ⚪ Paused | — | 41 | 2025-04-12 |
+| `streamhubpro` | TypeScript · Go · Rust | 🟡 Recent | ❌ failing | 130 | 2026-08-28 |
+| `JiyaSite` | TypeScript | ⚪ Paused | — | 21 | 2025-11-10 |
+| **Entergram** — persistent engineering memory / MCP server for AI coding agents | TypeScript · Node | 🟢 Active | ✅ passing | 155 | 2026-12-27 |
+
+<sub>Status: 🟢 pushed in the last 30 days · 🟡 last 6 months · ⚪ older · 🗄️ archived. CI: latest default-branch run of each workflow. Refreshed automatically 2026-12-29 (UTC).</sub>
 <!-- AUTO:FEATURED-TABLE:END -->
 
 ### 🌱 Open Source
 
 <!-- AUTO:OPENSOURCE-TABLE:START -->
-| Project | Description | Stack | Stars | Commits |
-|---|---|---|---|---|
-| [StockSage](https://github.com/chandrasaripaka/StockSage) | Stock analysis tooling | Python | ⭐ 3 | 78 |
-| [neurodynamicbrain](https://github.com/chandrasaripaka/neurodynamicbrain) | Portable cross-agent memory brain for Claude/AI agents | — | ⭐ 1 | 18 |
-| [LLMRouter](https://github.com/chandrasaripaka/LLMRouter) | LLM request routing | TypeScript | ⭐ 2 | 21 |
-| [debt4loop](https://github.com/chandrasaripaka/debt4loop) | Full-stack web app | TypeScript | ⭐ 0 | 20 |
-| [ai-portfolio](https://github.com/chandrasaripaka/ai-portfolio) | Portfolio site | TypeScript | ⭐ 0 | 6 |
-| [netscapy](https://github.com/chandrasaripaka/netscapy) | Network keyword detector tool | Python | ⭐ 0 | 2 |
-| [angular-sample](https://github.com/chandrasaripaka/angular-sample) | Angular sample app | TypeScript | ⭐ 0 | 3 |
-| [InterviewBuddies](https://github.com/chandrasaripaka/InterviewBuddies) | Interview prep tool | Java | ⭐ 0 | 2 |
+| Project | Description | Stack | Status | CI | Release | Open issues | Stars | Commits |
+|---|---|---|---|---|---|---|---|---|
+| [StockSage](https://github.com/chandrasaripaka/StockSage) | Stock analysis tooling | Python | 🟡 Recent | — | — | 0 | ⭐ 3 | 78 |
+| [LLMRouter](https://github.com/chandrasaripaka/LLMRouter) | LLM request routing | TypeScript | 🟡 Recent | — | — | 0 | ⭐ 2 | 21 |
+| [debt4loop](https://github.com/chandrasaripaka/debt4loop) | Full-stack web app | TypeScript | 🟡 Recent | — | — | 0 | ⭐ 0 | 20 |
+| [ai-portfolio](https://github.com/chandrasaripaka/ai-portfolio) | Portfolio site | TypeScript | 🟡 Recent | — | — | 0 | ⭐ 0 | 6 |
+| [netscapy](https://github.com/chandrasaripaka/netscapy) | Network keyword detector tool | Python | ⚪ Paused | — | — | 0 | ⭐ 0 | 2 |
+| [angular-sample](https://github.com/chandrasaripaka/angular-sample) · [live](https://stackblitz.com/edit/angular-ivy-9h7ns8) | Angular sample app | TypeScript | ⚪ Paused | — | — | 0 | ⭐ 0 | 3 |
+| [InterviewBuddies](https://github.com/chandrasaripaka/InterviewBuddies) | Interview prep tool | Java | ⚪ Paused | — | — | 0 | ⭐ 0 | 2 |
+| [imei-validator](https://github.com/chandrasaripaka/imei-validator) | — | JavaScript | 🟡 Recent | — | — | 0 | ⭐ 1 | 4 |
+| [arena-game-platform](https://github.com/chandrasaripaka/arena-game-platform) | — | JavaScript | 🟡 Recent | — | — | 0 | ⭐ 1 | 6 |
+| [crypto-games](https://github.com/chandrasaripaka/crypto-games) | — | JavaScript | 🟡 Recent | — | — | 0 | ⭐ 1 | 5 |
+| [react-node-test-chandra](https://github.com/chandrasaripaka/react-node-test-chandra) | — | JavaScript | 🟡 Recent | — | — | 0 | ⭐ 0 | 4 |
+| [marl-warehouse](https://github.com/chandrasaripaka/marl-warehouse) | — | Python | 🟡 Recent | — | — | 0 | ⭐ 0 | 4 |
+| [verbose-octo-parakeet](https://github.com/chandrasaripaka/verbose-octo-parakeet) | — | — | ⚪ Paused | — | — | 0 | ⭐ 0 | — |
+| [chandra-works](https://github.com/chandrasaripaka/chandra-works) | — | Jupyter Notebook | ⚪ Paused | — | — | 0 | ⭐ 0 | 1 |
+| [sandeza](https://github.com/chandrasaripaka/sandeza) | — | Java | ⚪ Paused | — | — | 0 | ⭐ 0 | 1 |
+| [datasci_course_materials](https://github.com/chandrasaripaka/datasci_course_materials) | — | — | ⚪ Paused | — | — | 0 | ⭐ 0 | — |
 <!-- AUTO:OPENSOURCE-TABLE:END -->
 
 <sub>Full list of 56 public repos on the [Repositories tab](https://github.com/chandrasaripaka?tab=repositories).</sub>
@@ -90,7 +100,7 @@ Private repos — details are confidential, shown here for scope and activity on
 ### 🔬 Deep Commit Statistics
 
 <!-- AUTO:STATS-NOTE:START -->
-<sub>Computed 2026-12-28 from each owned <b>non-fork</b> repo's default-branch history via the GitHub REST API — more accurate than the public contribution graph (which only counts commits made with a GitHub-verified email). Forks are excluded on purpose: counting their upstream history would wildly overstate the numbers.</sub>
+<sub>Computed 2026-12-29 from each owned <b>non-fork</b> repo's default-branch history via the GitHub REST API — more accurate than the public contribution graph (which only counts commits made with a GitHub-verified email). Forks are excluded on purpose: counting their upstream history would wildly overstate the numbers.</sub>
 <!-- AUTO:STATS-NOTE:END -->
 
 <!-- AUTO:STATS-TABLE:START -->
@@ -98,9 +108,9 @@ Private repos — details are confidential, shown here for scope and activity on
 |---|---|
 | Total repositories | 75 (56 public · 19 private · 39 forks) |
 | Original (non-fork) repositories | 36 |
-| **Total commits across owned repos** | **1521** |
+| **Total commits across owned repos** | **1523** |
 | — commits in private repos | 1259 (19 repos) |
-| — commits in public repos | 262 (17 repos) |
+| — commits in public repos | 264 (17 repos) |
 | Pull requests authored | 141 (129 merged · 8 open) |
 | Total stars earned | 10 |
 | Busiest repo by commits | `supergame-meme` — 509 commits |
