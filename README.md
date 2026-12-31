@@ -55,7 +55,7 @@ Private repos — details are confidential, shown here for scope and activity on
 | `JiyaSite` | TypeScript | ⚪ Paused | — | 21 | 2025-11-10 |
 | **Entergram** — persistent engineering memory / MCP server for AI coding agents | TypeScript · Node | 🟢 Active | ✅ passing | 155 | 2026-12-27 |
 
-<sub>Status: 🟢 pushed in the last 30 days · 🟡 last 6 months · ⚪ older · 🗄️ archived. CI: latest default-branch run of each workflow. Refreshed automatically 2026-12-30 (UTC).</sub>
+<sub>Status: 🟢 pushed in the last 30 days · 🟡 last 6 months · ⚪ older · 🗄️ archived. CI: latest default-branch run of each workflow. Refreshed automatically 2026-12-31 (UTC).</sub>
 <!-- AUTO:FEATURED-TABLE:END -->
 
 ### 🌱 Open Source
@@ -100,7 +100,7 @@ Private repos — details are confidential, shown here for scope and activity on
 ### 🔬 Deep Commit Statistics
 
 <!-- AUTO:STATS-NOTE:START -->
-<sub>Computed 2026-12-30 from each owned <b>non-fork</b> repo's default-branch history via the GitHub REST API — more accurate than the public contribution graph (which only counts commits made with a GitHub-verified email). Forks are excluded on purpose: counting their upstream history would wildly overstate the numbers.</sub>
+<sub>Computed 2026-12-31 from each owned <b>non-fork</b> repo's default-branch history via the GitHub REST API — more accurate than the public contribution graph (which only counts commits made with a GitHub-verified email). Forks are excluded on purpose: counting their upstream history would wildly overstate the numbers.</sub>
 <!-- AUTO:STATS-NOTE:END -->
 
 <!-- AUTO:STATS-TABLE:START -->
@@ -108,9 +108,9 @@ Private repos — details are confidential, shown here for scope and activity on
 |---|---|
 | Total repositories | 75 (56 public · 19 private · 39 forks) |
 | Original (non-fork) repositories | 36 |
-| **Total commits across owned repos** | **1534** |
+| **Total commits across owned repos** | **1535** |
 | — commits in private repos | 1259 (19 repos) |
-| — commits in public repos | 275 (17 repos) |
+| — commits in public repos | 276 (17 repos) |
 | Pull requests authored | 144 (132 merged · 8 open) |
 | Total stars earned | 10 |
 | Busiest repo by commits | `supergame-meme` — 509 commits |
